@@ -1,4 +1,9 @@
 # Azure AZ-305 学習ガイド
+
+> [!TIP]
+> **CBT 模擬試験シミュレーター（GitHub Pages）**: ブラウザからそのまま本試験モード・タイムアタックモード（5分/10分/15分）・学習モードを体験できます。  
+> 👉 **[Azure AZ-305 模擬試験 (CBT) を今すぐ受験する](https://jtakasuryuji.github.io/Azure-AZ-305-Study-Guide-JA/)**
+
 このスタディガイドは、**Microsoft Certified: Azure Solutions Architect Expert（AZ-305）** 試験に合格するための日本語学習ガイドです。最新の公式試験ガイド（2026年4月17日改訂準拠）に沿って、エンタープライズ規模の設計判断（ID・ガバナンス・データ・BC/DR・インフラ）を整理しています。同リポジトリ内の [practice-exam.html](practice-exam.html) で実試験 CBT 風の想定模擬試験を受験できます。
 
 ## 目次
